@@ -13,7 +13,9 @@ taxonomy:
 ## Timelock
 2,100 sats
 
-タイムロックとは、[ビットコイン](https://lostinbitcoin.sakuraweb.com/glossary/bitcoin-2/)取引の受取人が指定された期間、受け取ったビットコインを使用できないように設定する仕組みを指します。時間の長さは[ブロック高](https://lostinbitcoin.sakuraweb.com/glossary/block_height/)またはUnixタイムスタンプで指定できます。タイムロックは各[トランザクション](https://lostinbitcoin.sakuraweb.com/glossary/transaction/)の専用部分で指定されます。しかし、ほとんどのトランザクションではこの機能を使用しないため、タイムロックは空欄のままにされています。 タイムロックは、[ライトニング・ネットワーク](https://lostinbitcoin.sakuraweb.com/glossary/lightning_network/)を支える[ハッシュド・タイムロック・コントラクト（HTLC）](https://lostinbitcoin.sakuraweb.com/glossary/htlc/)を作成する際に有用です。
+タイムロックとは、一定の条件を満たすまで[ビットコイン](https://lostinbitcoin.sakuraweb.com/glossary/bitcoin-2/)を使えないようにする仕組みです。例えば、[トランザクション](https://lostinbitcoin.sakuraweb.com/glossary/transaction/)の `nLockTime` には、[ブロック高](https://lostinbitcoin.sakuraweb.com/glossary/block_height/)または時刻を指定できます。この欄は常に 4 バイトあり、値が 0 の場合、`nLockTime` による制限はありません。
+
+タイムロックは、[ライトニング・ネットワーク](https://lostinbitcoin.sakuraweb.com/glossary/lightning_network/)を支える[ハッシュド・タイムロック・コントラクト（HTLC）](https://lostinbitcoin.sakuraweb.com/glossary/htlc/)を作成する際に有用です。
 
 ---
 コンテンツの著作権は [River Financial](https://river.com/) に帰属します。二次利用の可否は権利者にご確認ください。 / All rights reserved to River Financial.
